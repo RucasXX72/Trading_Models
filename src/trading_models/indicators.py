@@ -68,5 +68,7 @@ def exponential_moving_average(prices: Sequence[float], period: int) -> list[flo
 if __name__ == "__main__":
     sample_prices = [100, 102, 101, 105, 107, 106, 110]
     print("Prices:   ", sample_prices)
-    print("3-day SMA:", [round(v, 2) for v in moving_average(sample_prices, 3)])
-    print("3-day EMA:", [round(v, 2) for v in exponential_moving_average(sample_prices, 3)])
+    sma = moving_average(sample_prices, 3)
+    ema = exponential_moving_average(sample_prices, 3)
+    print("3-day SMA:", [round(v, 2) for v in sma])
+    print("3-day EMA:", [round(v, 2) for v in ema])
